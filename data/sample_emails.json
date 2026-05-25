@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "sender": "security@bank-verification-login.net",
+        "subject": "Urgent: Verify your bank account",
+        "body": "Your account has been suspended. Click here to verify your password immediately.",
+        "urls": ["http://bank-verification-login.net/login"],
+        "attachments": ["invoice.zip"]
+    },
+    {
+        "id": 2,
+        "sender": "support@centennialcollege.ca",
+        "subject": "Class schedule update",
+        "body": "Your class schedule has been updated. Please check the student portal.",
+        "urls": ["https://centennialcollege.ca"],
+        "attachments": []
+    },
+    {
+        "id": 3,
+        "sender": "promo@free-gift-card-now.biz",
+        "subject": "You won a free gift card",
+        "body": "Limited time offer. Click here to claim your gift card now.",
+        "urls": ["http://free-gift-card-now.biz/claim"],
+        "attachments": []
+    },
+    {
+        "id": 4,
+        "sender": "it@company.com",
+        "subject": "Security alert: password reset required",
+        "body": "Login immediately and confirm your identity to avoid account suspension.",
+        "urls": ["http://password-reset-alert.xyz/reset"],
+        "attachments": ["reset_tool.exe"]
+    },
+    {
+        "id": 5,
+        "sender": "teacher@college.ca",
+        "subject": "Assignment reminder",
+        "body": "Please submit your assignment before the deadline.",
+        "urls": [],
+        "attachments": ["assignment.pdf"]
+    }
+]
